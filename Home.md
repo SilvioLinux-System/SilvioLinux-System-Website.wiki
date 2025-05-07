@@ -64,15 +64,17 @@ Processor: Core2Duo & AMD Of 1.8GHz
 Minimum Requirements Version (Based on BLFS Beyond Linux From Scratch Budgie x86_64 64-Bit)
 
 Processor: Intel Core2Quad & AMD Phenom Of 1.5GHz
-2GB RAM Memory
-10GB Storage Hard Disk
+4GB RAM Memory
+25GB Storage Hard Disk
 Placa de Video: RX400
 Placa de Video NVIDIA: No Supported
+Legacy BIOS: Supported
 
 Recommended Requirements Version (Based on BLFS Beyond Linux From Scratch Budgie x86_64 64-Bit)
 
 Processor: Intel Core & AMD Ryzen Of 1.8GHz
-4GB RAM Memory
-20GB Storage Hard Disk
+8GB RAM Memory
+25GB Storage Hard Disk
 Placa de Video: RX400
 Placa de Video NVIDIA: No Supported
+Legacy BIOS: Supported
